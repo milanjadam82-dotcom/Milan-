@@ -1,0 +1,8 @@
+{
+  "name": "Remix Milan AI YouTube Manager",
+  "description": "YouTube Manager for MILAN JADAM PRESENTS with AI SEO, Studio, Shorts Factory, Analytics, Content Calendar, and Comments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
